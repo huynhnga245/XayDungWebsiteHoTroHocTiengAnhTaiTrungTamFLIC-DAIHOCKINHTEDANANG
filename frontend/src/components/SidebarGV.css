@@ -1,0 +1,107 @@
+/* ========== TEACHER SIDEBAR ========== */
+.teacher-sidebar {
+  width: 240px;
+  height: 100%;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+  padding: 24px 0;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+.teacher-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px 20px;
+  border-bottom: 1px solid #f3f4f6;
+  margin-bottom: 8px;
+}
+
+.teacher-info h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.teacher-info p {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* ← dùng .teacher-sidebar .sidebar-menu để tránh conflict */
+.teacher-sidebar .sidebar-menu {
+  list-style: none;
+  padding: 0 12px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.teacher-sidebar .sidebar-menu li {
+  padding: 11px 14px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 500;
+  color: #374151;
+  border-radius: 10px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.teacher-sidebar .sidebar-menu li:hover {
+  background: #fff7ed;
+  color: #f97316;
+}
+
+.teacher-sidebar .sidebar-menu li.active {
+  background: #f97316;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Avatar */
+.avatar-wrapper {
+  cursor: pointer;
+  position: relative;
+  display: inline-block;
+}
+
+.avatar-img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-placeholder {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #f97316;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-overlay {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.avatar-wrapper:hover .avatar-overlay {
+  opacity: 1;
+}
